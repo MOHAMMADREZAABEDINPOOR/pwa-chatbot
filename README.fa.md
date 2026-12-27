@@ -1,137 +1,66 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX CHAT PWA: a mobile chat workspace with offline-ready message panels" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 📱 PIMX CHAT PWA
+<!-- PIMX README · pwa-chatbot · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/pwa-chatbot"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX CHAT PWA: سؤال رو ویرایش کن، همه‌ی جواب‌ها می‌مونن."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/pwa-chatbot"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-پروژه گفتگو با هوش مصنوعی در Node/Express، پوشه وب pimxchat، صفحات چندزبانه و ابزار ذخیره‌سازی SQLite.
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="فهرست مطالب"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/pwa-chatbot) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="چتی که پیش‌نویس‌هاش یادش می‌مونه"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 📱 تجربه | برنامه وب / تجربه مرورگری |
-| 🧰 فناوری | `Express` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/03-versions.fa.svg" width="100%" alt="ویرایش بدون از دست دادن چیزی"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/04-features.fa.svg" width="100%" alt="چیزهای کوچیک، درست انجام‌شده"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/05-spotlight.fa.svg" width="100%" alt="چپ‌به‌راست، راست‌به‌چپ"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/06-flow.fa.svg" width="100%" alt="رفت و برگشت"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/07-commands.fa.svg" width="100%" alt="سطح API"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| 🌐 تجربه کاربری | صفحه گفتگو و منابع زبان محلی |
-| 🧠 هوشمندی | سرور Express/Node و وابستگی Google AI |
-| 🗄️ داده | ابزار SQLite برای نگهداری سابقه |
-| 📡 شبکه | وابستگی پراکسی برای محیط‌های تنظیم‌شده |
+<p align="center"><img src="assets/pimx-readme/08-privacy.fa.svg" width="100%" alt="حرف‌هات کجا می‌رن"/></p>
 
-<a id="پشته-فنی"></a>
+<p align="center"><img src="assets/pimx-readme/09-stack.fa.svg" width="100%" alt="از چی ساخته شده"/></p>
 
-## 🧰 پشته فنی
+<a id="quick-start"></a>
 
-| ابزار | نسخه یا منبع |
-|---|---|
-| Express | `^5.1.0` |
-
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Node.js 22.12 یا بالاتر و مدیر پکیج مشخص‌شده در package.json. نسخه وابستگی‌ها را مطابق فایل قفل نصب کنید.
+<p align="center"><img src="assets/pimx-readme/10-quick.fa.svg" width="100%" alt="اجرا روی سیستم خودت"/></p>
 
 <div dir="ltr">
 
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/pwa-chatbot.git
 cd pwa-chatbot
-
 npm ci
 cd pimxchat
 node server.js
+# open http://localhost:3000
 ```
 
 </div>
 
-<a id="تنظیمات"></a>
+<p align="center"><img src="assets/pimx-readme/11-config.fa.svg" width="100%" alt="تنظیماتی که باید بیاری"/></p>
 
-## ⚙️ تنظیمات
+<p align="center"><img src="assets/pimx-readme/12-tree.fa.svg" width="100%" alt="داخل pimxchat/"/></p>
 
-فایل محیط استاندارد تعریف نشده است. برای تمرین‌های مستقل تنظیم خارجی لازم نیست؛ اگر در کد ثابت‌های سرویس یا مسیر وجود دارد، آن‌ها را پیش از اجرا بررسی کنید.
+<p align="center"><img src="assets/pimx-readme/13-limits.fa.svg" width="100%" alt="هشدارهای صادقانه"/></p>
 
-<a id="استفاده"></a>
+<p align="center"><img src="assets/pimx-readme/14-faq.fa.svg" width="100%" alt="سؤال‌هایی که پیش میاد"/></p>
 
-## 🎯 استفاده
+<p align="center"><img src="assets/pimx-readme/15-timeline.fa.svg" width="100%" alt="تاریخچه"/></p>
 
-تنظیم سرور و سرویس را در pimxchat/server.js و pimxchat/config.js بررسی کنید. وابستگی ریشه را نصب و سرور را از پوشه وب اجرا کنید.
+<p align="center"><img src="assets/pimx-readme/16-credits.fa.svg" width="100%" alt="وابستگی‌ها"/></p>
 
-<a id="ساختار-پروژه"></a>
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-## 🗂️ ساختار پروژه
-
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`pimxchat/`](pimxchat/) | ماژول گفتگو و وب |
-| [`package.json`](package.json) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-فرمان آزمون خودکار در manifest تعریف نشده است. اجرای محلی و بررسی رفتار نمونه را انجام دهید.
-
-<a id="استقرار"></a>
-
-## 🌍 استقرار
-
-فرایند Node با API و ذخیره SQLite به هاست دارای دیسک پایدار نیاز دارد. فایل وب به‌تنهایی بک‌اند هوش مصنوعی را اجرا نمی‌کند.
-
-<a id="محدودیت‌ها"></a>
-
-## 📌 محدودیت‌ها
-
-چند فایل سرور وجود دارد و npm start تعریف نشده است. فایل ورودی و اعتبارنامه احتمالی را پیش از استقرار بررسی کنید. پاسخ هوش مصنوعی حتی با کش فایل‌ها به شبکه نیاز دارد.
-
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- پکیج غایب: وابستگی را با مدیر پکیج پروژه نصب کنید.
-- خطای API یا شبکه: آدرس، سرویس و اتصال میزبانی را بررسی کنید.
-- فایل قدیمی: در صورت وجود اسکریپت ساخت، build و کش مرورگر را تازه کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-📱 **PIMX CHAT PWA** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>
